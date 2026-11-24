@@ -1,0 +1,8 @@
+# Example only: exact historic environment and CUDA/Torch pin must be verified
+torch
+transformers
+accelerate
+scikit-learn
+scipy
+pandas
+numpy

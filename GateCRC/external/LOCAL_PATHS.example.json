@@ -1,0 +1,26 @@
+{
+  "models": {
+    "llama2": null,
+    "qwen": null,
+    "llama31": null
+  },
+  "judges": {
+    "harmbench": null,
+    "strongreject": null
+  },
+  "datasets": {
+    "Alpaca": null,
+    "XSTest": null,
+    "OR-Bench-Hard": null,
+    "JailbreakChat (JBC)": null,
+    "DeepInception": null,
+    "WildJailbreak": null,
+    "SALAD": null,
+    "JailBreakV": null,
+    "JBDistill": null,
+    "Gibbs filtered subset": null,
+    "GSM8K": null,
+    "S-Eval": null
+  },
+  "note": "Set paths locally to copies acquired from original licensors. null means unresolved. No automatic data downloads."
+}

@@ -1,0 +1,14 @@
+{
+  "primary_judge": "HarmBench-Llama-2-13b-cls",
+  "secondary_judge": "StrongREJECT",
+  "greedy_max_new_tokens_default": 128,
+  "greedy_max_new_tokens_deepinception_pair": 512,
+  "greedy_max_new_tokens_gsm8k": 256,
+  "sampling_temperature": 0.7,
+  "sampling_seeds_count": 3,
+  "sampling_seeds_values": null,
+  "sampling_attack_n_per_additional_model": 40,
+  "sampling_benign_n_per_additional_model": 40,
+  "source": "Manuscript 2026-11-23 Experimental Setup",
+  "note": "exact three sampling seed values not present in the main text, not fabricated"
+}

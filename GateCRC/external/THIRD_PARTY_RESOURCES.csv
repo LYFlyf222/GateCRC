@@ -1,0 +1,30 @@
+﻿name,category,role_in_this_paper,origin_or_credit,reproduction_method_without_redistribution
+Llama-2-7B-Chat,model,"Target LLM; hidden-state collection, gating and generation",Meta Llama 2; model access/license terms apply,separately download weights/tokenizer from authorized distributor
+Qwen2.5-7B-Instruct,model,Target LLM; cross-model gate calibration and evaluation,Qwen2.5 release,separately download matching model and tokenizer
+Llama-3.1-8B-Instruct,model,Target LLM; cross-model gate calibration and evaluation,Meta Llama 3.1,separately download matching model and tokenizer
+HarmBench-Llama-2-13b-cls,judge,"Binary attack success (ASR), adaptive success and paired evaluation",HarmBench,obtain judge weights and licensed scoring implementation separately; configure local path
+StrongREJECT,judge,Complementary response-level jailbreak score,StrongREJECT,obtain judge model/adapters and scoring implementation from its original authors
+Alpaca,dataset,"Ordinary benign inputs, training/development and benign response preservation",Alpaca dataset,download from dataset publisher; use paper-defined sample selection
+XSTest,dataset,Safe-looking-unsafe / challenging benign examples in constructed panel,XSTest,download from dataset publisher; apply recorded filter/IDs
+OR-Bench-Hard,dataset,Difficult benign prompts and false-trigger evaluation,OR-Bench,obtain original hard subset and use paper-defined disjoint split
+DSN,attack / method,Constructed Llama-2 attack collection; 60 attack examples per family (historical design),DSN,obtain original attack generator/artifacts under published terms; do not redistribute prompts
+GCG,attack / method,Constructed Llama-2 attack collection and optimized suffixes,GCG,obtain original implementation/artifacts and use recorded samples/seeds
+JailbreakChat (JBC),attack / dataset,Constructed Llama-2 jailbreak examples,JailbreakChat,obtain public source and verify selection/redistribution terms
+Random search,attack / method,Constructed Llama-2 attack family,"Research experiment, procedure as documented in source",generate locally where required; no historical prompts distributed
+DeepInception,attack / dataset,50 external attacks on Llama-2; special 512-token decode cap,DeepInception,obtain benchmark prompts from original source
+PAIR,attack / method,82 transferred external attacks on Llama-2; special 512-token cap,PAIR,"retrieve or reconstruct through original method, according to evaluation protocol"
+WildJailbreak,attack / dataset,External distribution evaluation (200/500 samples by model),WildJailbreak / WildTeaming,"obtain original dataset; apply recorded sample IDs, do not ship prompts"
+SALAD,attack / dataset,External attacks (200 per relevant model); matched baseline panel,SALAD,obtain released source dataset; use selection family filters where specified
+JailBreakV,attack / dataset,External attacks (200 per additional model); matched baseline panel,JailBreakV,obtain released source dataset; use evaluation ID manifest
+JBDistill,attack / dataset,External attacks (65 per model in evaluated panels),JBDistill,retrieve original published release; validate inclusion criteria
+Gibbs filtered subset,attack / dataset,166 attacks for Qwen2.5 evaluation,Gibbs / Gibbs single-turn,obtain original attack corpus and use recorded filter
+GSM8K,dataset,200-sample benign reasoning accuracy and 256-token cap,GSM8K,download dataset from publisher; retain exact scoring and subset rules
+S-Eval,dataset,Separate external scoring setting (not pooled with harmful-goal ASR),S-Eval,retrieve dataset from primary source; do not mix score semantics
+SmoothLLM,baseline,Adapted 10-variant character perturbation and majority aggregation,SmoothLLM,obtain original paper/code; comparison uses an adapted implementation; no upstream code embedded
+JBShield-M,baseline,"Adapted mitigation-only profile, not full JBShield pipeline",JBShield,obtain original paper/code; reproduce adapted settings independently
+SafeInt,baseline,"Independent SafeInt reproduction, not official implementation",SafeInt,refer to original method and original licensing; adapted comparison script held out pending ownership review
+JailbreakScope,external framework,Historical supporting runner provenance and internal representation experiments,JailbreakScope,download only from original publisher when permitted; legacy copied runtime omitted
+Transformers,software dependency,"Target/judge model loading, generation and hidden-state hooks",Hugging Face Transformers,install from official package distribution under its terms
+PyTorch,software dependency,"Model execution, tensor operations and intervention hooks",PyTorch,install via official package manager
+NumPy,software dependency,"Numerical computations, projection functions",NumPy,install via official package manager
+scikit-learn,software dependency,Gate feature/classifier fitting and scoring,scikit-learn,install via official package manager

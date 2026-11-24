@@ -1,0 +1,14 @@
+{
+  "model": "Llama-2-7B-Chat",
+  "internal_threshold": 0.8555,
+  "semantic_threshold": 0.8306682668065484,
+  "crc_strength": 0.05,
+  "crc_layers": null,
+  "internal_fusion_weights": [
+    0.5,
+    0.4,
+    0.1
+  ],
+  "crc_layers_status": "not enumerated in manuscript setup; requires original frozen run manifest verification",
+  "provenance": "GateCRC_REPRO_SUBMISSION.zip: configs/config_status.json (frozen metadata); 2026-11-23 paper Table setup"
+}

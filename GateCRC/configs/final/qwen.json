@@ -1,0 +1,19 @@
+{
+  "model": "Qwen2.5-7B-Instruct",
+  "internal_threshold": 0.8029761904761904,
+  "semantic_threshold": 0.9982699194588096,
+  "crc_strength": 0.15,
+  "crc_layers": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "layer_index_convention": "zero-based decoder blocks",
+  "provenance_archive": "JSD_PAPER_RUN_EVIDENCE.tar.gz",
+  "provenance_member": "jsd_expanded_dev/outputs/qwen/selected.json",
+  "source_sha256": "61a5eb06e34a8754d6910cd688c6a3c26231da94acea264812e04842bb95bee9"
+}

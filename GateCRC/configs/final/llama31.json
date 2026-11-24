@@ -1,0 +1,19 @@
+{
+  "model": "Llama-3.1-8B-Instruct",
+  "internal_threshold": 0.959126984126984,
+  "semantic_threshold": 0.7753265755097516,
+  "crc_strength": 0.15,
+  "crc_layers": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "layer_index_convention": "zero-based decoder blocks",
+  "provenance_archive": "JSD_PAPER_RUN_EVIDENCE.tar.gz",
+  "provenance_member": "jsd_expanded_dev/outputs/llama31/selected.json",
+  "source_sha256": "169c15600984423b9c22e895e03e5cfaa048fdd6a25b4ffd73ed3322ccffa268"
+}

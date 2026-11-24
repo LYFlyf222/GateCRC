@@ -1,0 +1,14 @@
+{
+  "files_scanned": 39,
+  "static_scan_findings": [],
+  "excluded_from_previous_release": [
+    "configs/llama2/*.npz",
+    "results/aggregates/*",
+    "implementations/legacy_runtime/*",
+    "implementations/baselines/*",
+    "implementations/experiments/safeint_reproduction.py",
+    "implementations/experiments/safeint_e5.py",
+    "implementations/experiments/extra_judges_v3.py"
+  ],
+  "limits": "Static check only. Code ownership, license terms and GPU execution not verified."
+}
